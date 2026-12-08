@@ -1,4 +1,4 @@
-FROM docker.io/library/ubuntu:24.04@sha256:fe81560990fae86dc4743202b2cb4d3df98d0bcf949173cecef15ce1127ef852
+FROM docker.io/library/ubuntu:24.04@sha256:168a88cc61bdd95c8f871e3903d4e0a525e340c2b28a70dadd6d1503ecc7c391
 
 LABEL org.opencontainers.image.vendor="Ministry of Justice" \
       org.opencontainers.image.authors="Analytical Platform (analytical-platform@digital.justice.gov.uk)" \
@@ -53,7 +53,7 @@ apt-get install --no-install-recommends --yes \
   "gpgv=2.4.4-2ubuntu17.6" \
   "gzip=1.12-1ubuntu3.2" \
   "libncursesw6=6.4+20240113-1ubuntu2.2" \
-  "libpq-dev=16.15-0ubuntu0.24.04.1" \
+  "libpq-dev=16.16-0ubuntu0.24.04.1" \
   "libtinfo6=6.4+20240113-1ubuntu2.2" \
   "libpcre2-8-0=10.42-4ubuntu2.2" \
   "ncurses-base=6.4+20240113-1ubuntu2.2" \
