@@ -37,8 +37,8 @@ apt-get install --no-install-recommends --yes --only-upgrade \
   "bsdutils=1:2.39.3-9ubuntu6.7" \
   "libapt-pkg6.0t64=2.8.4ubuntu0.1" \
   "libattr1=1:2.5.2-1ubuntu0.1" \
-  "libc-bin=2.39-0ubuntu8.12" \
-  "libc6=2.39-0ubuntu8.12" \
+  "libc-bin=2.39-0ubuntu8.13" \
+  "libc6=2.39-0ubuntu8.13" \
   "libblkid1=2.39.3-9ubuntu6.7" \
   "libmount1=2.39.3-9ubuntu6.7" \
   "libsmartcols1=2.39.3-9ubuntu6.7" \
@@ -50,7 +50,7 @@ apt-get install --no-install-recommends --yes --only-upgrade \
 apt-get install --no-install-recommends --yes \
   "ca-certificates=20261130ubuntu0.24.04.1" \
   "curl=8.5.0-2ubuntu10.16" \
-  "gpgv=2.4.4-2ubuntu17.6" \
+  "gpgv=2.4.4-2ubuntu17.7" \
   "gzip=1.12-1ubuntu3.2" \
   "libncursesw6=6.4+20240113-1ubuntu2.2" \
   "libpq-dev=16.16-0ubuntu0.24.04.1" \
