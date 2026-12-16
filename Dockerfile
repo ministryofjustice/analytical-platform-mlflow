@@ -1,4 +1,4 @@
-FROM docker.io/library/ubuntu:24.04@sha256:168a88cc61bdd95c8f871e3903d4e0a525e340c2b28a70dadd6d1503ecc7c391
+FROM docker.io/library/ubuntu:24.04@sha256:b70dd3c4c01054b2d52f59986b17a9b070612a0a8eee1bc8a8dde885bd120e18
 
 LABEL org.opencontainers.image.vendor="Ministry of Justice" \
       org.opencontainers.image.authors="Analytical Platform (analytical-platform@digital.justice.gov.uk)" \
@@ -35,6 +35,9 @@ apt-get update --yes
 apt-get install --no-install-recommends --yes --only-upgrade \
   "apt=2.8.4ubuntu0.1" \
   "bsdutils=1:2.39.3-9ubuntu6.7" \
+  "gcc-14-base=14.2.0-4ubuntu2~24.04.2" \
+  "libgcc-s1=14.2.0-4ubuntu2~24.04.2" \
+  "libstdc++6=14.2.0-4ubuntu2~24.04.2" \
   "libapt-pkg6.0t64=2.8.4ubuntu0.1" \
   "libattr1=1:2.5.2-1ubuntu0.1" \
   "libc-bin=2.39-0ubuntu8.13" \
@@ -58,7 +61,7 @@ apt-get install --no-install-recommends --yes \
   "libpcre2-8-0=10.42-4ubuntu2.2" \
   "ncurses-base=6.4+20240113-1ubuntu2.2" \
   "ncurses-bin=6.4+20240113-1ubuntu2.2" \
-  "perl-base=5.38.2-3.2ubuntu0.7" \
+  "perl-base=5.38.2-3.2ubuntu0.8" \
   "python3.12=3.12.3-1ubuntu0.18" \
   "python3-pip=24.0+dfsg-1ubuntu1.3"
 
