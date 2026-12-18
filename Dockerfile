@@ -52,7 +52,7 @@ apt-get install --no-install-recommends --yes --only-upgrade \
 
 apt-get install --no-install-recommends --yes \
   "ca-certificates=20261130ubuntu0.24.04.1" \
-  "curl=8.5.0-2ubuntu10.16" \
+  "curl=8.5.0-2ubuntu10.17" \
   "gpgv=2.4.4-2ubuntu17.7" \
   "gzip=1.12-1ubuntu3.2" \
   "libncursesw6=6.4+20240113-1ubuntu2.2" \
@@ -61,7 +61,7 @@ apt-get install --no-install-recommends --yes \
   "libpcre2-8-0=10.42-4ubuntu2.2" \
   "ncurses-base=6.4+20240113-1ubuntu2.2" \
   "ncurses-bin=6.4+20240113-1ubuntu2.2" \
-  "perl-base=5.38.2-3.2ubuntu0.8" \
+  "perl-base=5.38.2-3.2ubuntu0.9" \
   "python3.12=3.12.3-1ubuntu0.19" \
   "python3-pip=24.0+dfsg-1ubuntu1.3"
 
