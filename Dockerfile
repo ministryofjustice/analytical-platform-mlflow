@@ -46,7 +46,9 @@ apt-get install --no-install-recommends --yes --only-upgrade \
   "libmount1=2.39.3-9ubuntu6.7" \
   "libsmartcols1=2.39.3-9ubuntu6.7" \
   "libuuid1=2.39.3-9ubuntu6.7" \
+  "login=1:4.13+dfsg1-4ubuntu3.4" \
   "mount=2.39.3-9ubuntu6.7" \
+  "passwd=1:4.13+dfsg1-4ubuntu3.4" \
   "util-linux=2.39.3-9ubuntu6.7" \
   "zlib1g=1:1.3.dfsg-3.1ubuntu2.3"
 
